@@ -1,0 +1,5 @@
+C:\Users\Admin\Documents\TRABAJO OJO MUY IMPORTATE\anonimos\anonimus-comptetencia\anonimus\obj\Debug\net10.0\anonimus.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Documents\TRABAJO OJO MUY IMPORTATE\anonimos\anonimus-comptetencia\anonimus\obj\Debug\net10.0\anonimus.AssemblyInfoInputs.cache
+C:\Users\Admin\Documents\TRABAJO OJO MUY IMPORTATE\anonimos\anonimus-comptetencia\anonimus\obj\Debug\net10.0\anonimus.AssemblyInfo.cs
+C:\Users\Admin\Documents\TRABAJO OJO MUY IMPORTATE\anonimos\anonimus-comptetencia\anonimus\obj\Debug\net10.0\anonimus.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Documents\TRABAJO OJO MUY IMPORTATE\anonimos\anonimus-comptetencia\anonimus\obj\Debug\net10.0\anonimus.sourcelink.json
